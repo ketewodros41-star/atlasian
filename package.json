@@ -1,0 +1,21 @@
+{
+  "name": "typescript-website",
+  "version": "1.0.0",
+  "description": "A simple TypeScript and CSS website",
+  "main": "dist/app.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "serve": "npx http-server -p 8080"
+  },
+  "keywords": [
+    "typescript",
+    "website",
+    "css"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
